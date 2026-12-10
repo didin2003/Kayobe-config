@@ -24,14 +24,14 @@
 
 # Ansible inventory group in which network data plane services are deployed.
 # Default is 'network'.
-#controller_network_group:
+#controller_network_group: provision_net
 
 ###############################################################################
 # Controller network interface configuration.
 
 # List of networks to which controller nodes are attached.
-#controller_network_interfaces:
-
+controller_network_interfaces:
+  - provision_net
 # List of default networks to which controller nodes are attached.
 #controller_default_network_interfaces:
 

@@ -1,0 +1,3085 @@
+{
+    "inventory": {
+        "bmc_address": "192.168.20.11",
+        "bmc_mac": "ec:eb:b8:8c:da:7e",
+        "bmc_v6address": "fe80::eeeb:b8ff:fe8c:da7e",
+        "boot": {
+            "current_boot_mode": "uefi",
+            "pxe_interface": "ec:eb:b8:88:68:70"
+        },
+        "cpu": {
+            "architecture": "x86_64",
+            "count": 80,
+            "flags": [
+                "fpu",
+                "vme",
+                "de",
+                "pse",
+                "tsc",
+                "msr",
+                "pae",
+                "mce",
+                "cx8",
+                "apic",
+                "sep",
+                "mtrr",
+                "pge",
+                "mca",
+                "cmov",
+                "pat",
+                "pse36",
+                "clflush",
+                "dts",
+                "acpi",
+                "mmx",
+                "fxsr",
+                "sse",
+                "sse2",
+                "ss",
+                "ht",
+                "tm",
+                "pbe",
+                "syscall",
+                "nx",
+                "pdpe1gb",
+                "rdtscp",
+                "lm",
+                "constant_tsc",
+                "art",
+                "arch_perfmon",
+                "pebs",
+                "bts",
+                "rep_good",
+                "nopl",
+                "xtopology",
+                "nonstop_tsc",
+                "cpuid",
+                "aperfmperf",
+                "pni",
+                "pclmulqdq",
+                "dtes64",
+                "monitor",
+                "ds_cpl",
+                "vmx",
+                "smx",
+                "est",
+                "tm2",
+                "ssse3",
+                "sdbg",
+                "fma",
+                "cx16",
+                "xtpr",
+                "pdcm",
+                "pcid",
+                "dca",
+                "sse4_1",
+                "sse4_2",
+                "x2apic",
+                "movbe",
+                "popcnt",
+                "tsc_deadline_timer",
+                "aes",
+                "xsave",
+                "avx",
+                "f16c",
+                "rdrand",
+                "lahf_lm",
+                "abm",
+                "3dnowprefetch",
+                "cpuid_fault",
+                "epb",
+                "cat_l3",
+                "cdp_l3",
+                "pti",
+                "intel_ppin",
+                "ssbd",
+                "mba",
+                "ibrs",
+                "ibpb",
+                "stibp",
+                "tpr_shadow",
+                "flexpriority",
+                "ept",
+                "vpid",
+                "ept_ad",
+                "fsgsbase",
+                "tsc_adjust",
+                "bmi1",
+                "hle",
+                "avx2",
+                "smep",
+                "bmi2",
+                "erms",
+                "invpcid",
+                "rtm",
+                "cqm",
+                "mpx",
+                "rdt_a",
+                "avx512f",
+                "avx512dq",
+                "rdseed",
+                "adx",
+                "smap",
+                "clflushopt",
+                "clwb",
+                "intel_pt",
+                "avx512cd",
+                "avx512bw",
+                "avx512vl",
+                "xsaveopt",
+                "xsavec",
+                "xgetbv1",
+                "xsaves",
+                "cqm_llc",
+                "cqm_occup_llc",
+                "cqm_mbm_total",
+                "cqm_mbm_local",
+                "dtherm",
+                "ida",
+                "arat",
+                "pln",
+                "pts",
+                "hwp",
+                "hwp_act_window",
+                "hwp_pkg_req",
+                "vnmi",
+                "pku",
+                "ospke",
+                "md_clear",
+                "flush_l1d",
+                "arch_capabilities"
+            ],
+            "frequency": "3700.0000",
+            "model_name": "Intel(R) Xeon(R) Gold 6138 CPU @ 2.00GHz",
+            "socket_count": 2
+        },
+        "disks": [
+            {
+                "by_path": "/dev/disk/by-path/pci-0000:12:00.0-scsi-0:1:0:0",
+                "hctl": "1:1:0:0",
+                "logical_sectors": 512,
+                "model": "LOGICAL VOLUME",
+                "name": "/dev/sdb",
+                "physical_sectors": 4096,
+                "rotational": false,
+                "serial": "PEYHL0C52HD057",
+                "size": 960139976704,
+                "tran": "sas",
+                "vendor": "HPE",
+                "wwn": "0x60000d10001cd119ebcc795aa0c1a869",
+                "wwn_vendor_extension": "0xebcc795aa0c1a869",
+                "wwn_with_extension": "0x60000d10001cd119ebcc795aa0c1a869"
+            }
+        ],
+        "hostname": "localhost.localdomain",
+        "interfaces": [
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693137"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c201000a"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:71",
+                "name": "eno2",
+                "pci_address": "0000:02:00.1",
+                "product": "0x1657",
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "ixgbe",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "8c:dc:d4:b5:84:5c",
+                "name": "eno5",
+                "pci_address": "0000:5d:00.0",
+                "product": "0x1528",
+                "speed_mbps": 10000,
+                "vendor": "0x8086"
+            },
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": "10.10.10.145",
+                "ipv6_address": "fe80::eeeb:b8ff:fe88:6872%eno3",
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693231"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        8,
+                        "1102fe80000000000000a6b439fffe576dee02000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c2010001"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:72",
+                "name": "eno3",
+                "pci_address": "0000:02:00.2",
+                "product": "0x1657",
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": "192.168.40.106",
+                "ipv6_address": "fe80::eeeb:b8ff:fe88:6870%eno1",
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693133"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c2010028"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:70",
+                "name": "eno1",
+                "pci_address": "0000:02:00.0",
+                "product": "0x1657",
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "ixgbe",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "8c:dc:d4:b5:84:5d",
+                "name": "eno6",
+                "pci_address": "0000:5d:00.1",
+                "product": "0x1528",
+                "speed_mbps": 10000,
+                "vendor": "0x8086"
+            },
+            {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "ec:eb:b8:88:68:73",
+                "name": "eno4",
+                "pci_address": "0000:02:00.3",
+                "product": "0x1657",
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            }
+        ],
+        "memory": {
+            "physical_mb": 65536,
+            "total": 67145265152
+        },
+        "system_vendor": {
+            "firmware": {
+                "build_date": "07/23/2026",
+                "vendor": "HPE",
+                "version": "U32"
+            },
+            "manufacturer": "HPE",
+            "product_name": "ProLiant DL360 Gen10 (867958-B21)",
+            "serial_number": "MXQ81403RN"
+        }
+    },
+    "plugin_data": {
+        "all_interfaces": {
+            "eno1": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": "192.168.40.106",
+                "ipv6_address": "fe80::eeeb:b8ff:fe88:6870",
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693133"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c2010028"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:70",
+                "name": "eno1",
+                "pci_address": "0000:02:00.0",
+                "product": "0x1657",
+                "pxe_enabled": true,
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            "eno2": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693137"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c201000a"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:71",
+                "name": "eno2",
+                "pci_address": "0000:02:00.1",
+                "product": "0x1657",
+                "pxe_enabled": false,
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            "eno3": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": "10.10.10.145",
+                "ipv6_address": "fe80::eeeb:b8ff:fe88:6872",
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693231"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        8,
+                        "1102fe80000000000000a6b439fffe576dee02000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c2010001"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:72",
+                "name": "eno3",
+                "pci_address": "0000:02:00.2",
+                "product": "0x1657",
+                "pxe_enabled": false,
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            "eno4": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "ec:eb:b8:88:68:73",
+                "name": "eno4",
+                "pci_address": "0000:02:00.3",
+                "product": "0x1657",
+                "pxe_enabled": false,
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            },
+            "eno5": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "ixgbe",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "8c:dc:d4:b5:84:5c",
+                "name": "eno5",
+                "pci_address": "0000:5d:00.0",
+                "product": "0x1528",
+                "pxe_enabled": false,
+                "speed_mbps": 10000,
+                "vendor": "0x8086"
+            },
+            "eno6": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "ixgbe",
+                "has_carrier": false,
+                "ipv4_address": null,
+                "ipv6_address": null,
+                "lldp": [],
+                "mac_address": "8c:dc:d4:b5:84:5d",
+                "name": "eno6",
+                "pci_address": "0000:5d:00.1",
+                "product": "0x1528",
+                "pxe_enabled": false,
+                "speed_mbps": 10000,
+                "vendor": "0x8086"
+            }
+        },
+        "boot_interface": "ec:eb:b8:88:68:70",
+        "configuration": {
+            "collectors": [
+                "default",
+                "logs",
+                "pci-devices"
+            ],
+            "managers": [
+                {
+                    "name": "generic_hardware_manager",
+                    "version": "1.2"
+                }
+            ]
+        },
+        "error": null,
+        "macs": [
+            "ec:eb:b8:88:68:70"
+        ],
+        "parsed_lldp": {
+            "eno1": {
+                "switch_capabilities_enabled": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_capabilities_support": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_chassis_id": "a4:b4:39:57:6d:ee",
+                "switch_mgmt_addresses": [
+                    "10.10.10.112"
+                ],
+                "switch_port_id": "gi13",
+                "switch_port_untagged_vlan_id": 40,
+                "switch_system_name": "Access-C-SG250-SW2"
+            },
+            "eno2": {
+                "switch_capabilities_enabled": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_capabilities_support": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_chassis_id": "a4:b4:39:57:6d:ee",
+                "switch_mgmt_addresses": [
+                    "10.10.10.112"
+                ],
+                "switch_port_id": "gi17",
+                "switch_port_untagged_vlan_id": 10,
+                "switch_system_name": "Access-C-SG250-SW2"
+            },
+            "eno3": {
+                "switch_capabilities_enabled": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_capabilities_support": [
+                    "Bridge",
+                    "Router"
+                ],
+                "switch_chassis_id": "a4:b4:39:57:6d:ee",
+                "switch_mgmt_addresses": [
+                    "10.10.10.112",
+                    "fe80::a6b4:39ff:fe57:6dee"
+                ],
+                "switch_port_id": "gi21",
+                "switch_port_untagged_vlan_id": 1,
+                "switch_system_name": "Access-C-SG250-SW2"
+            }
+        },
+        "pci_devices": [
+            {
+                "bus": "0000:5b:0f.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0b.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0b.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2049",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:1f.2",
+                "class": "058000",
+                "numa_node_id": "0",
+                "product_id": "a1a1",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2043",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:1c.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "a190",
+                "revision": "f9",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2047",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:08.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2014",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:05.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:05.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0c.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2040",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:02:00.2",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1657",
+                "revision": "01",
+                "vendor_id": "14e4"
+            },
+            {
+                "bus": "0000:85:1d.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2056",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:12.1",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "204d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2044",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:05.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:05.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2025",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:17.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:0f.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0b.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0d.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "204b",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:1f.0",
+                "class": "060100",
+                "numa_node_id": "0",
+                "product_id": "a1c1",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2085",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2041",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:16.4",
+                "class": "078000",
+                "numa_node_id": "0",
+                "product_id": "a1be",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:01:00.4",
+                "class": "0c0320",
+                "numa_node_id": "0",
+                "product_id": "22f6",
+                "revision": "00",
+                "vendor_id": "103c"
+            },
+            {
+                "bus": "0000:36:0a.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2045",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:05.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0b.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:02:00.0",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1657",
+                "revision": "01",
+                "vendor_id": "14e4"
+            },
+            {
+                "bus": "0000:85:1d.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2054",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:00.0",
+                "class": "060400",
+                "numa_node_id": "1",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2042",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:08.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2016",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:11.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:12.1",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "204d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:05.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2024",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:05.4",
+                "class": "080020",
+                "numa_node_id": "1",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:17.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1d.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2057",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0d.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2049",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:16.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2083",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:01:00.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "3307",
+                "revision": "07",
+                "vendor_id": "103c"
+            },
+            {
+                "bus": "0000:ae:0c.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2047",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:10.0",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2043",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0b.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5d:00.0",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1528",
+                "revision": "01",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2086",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2040",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:08.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2014",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:11.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0b.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "204a",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:05.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1d.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2055",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:0e.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:11.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2081",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:16.0",
+                "class": "078000",
+                "numa_node_id": "0",
+                "product_id": "a1ba",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:16.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0d.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "204b",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:01:00.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "3306",
+                "revision": "07",
+                "vendor_id": "103c"
+            },
+            {
+                "bus": "0000:ae:0c.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2045",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2041",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:10.0",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2084",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0b.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2048",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:00.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2046",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:05.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:16.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:11.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:0e.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0d.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2049",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0c.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2043",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:12.4",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "204c",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2047",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:09.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2066",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:12:00.0",
+                "class": "010700",
+                "numa_node_id": "0",
+                "product_id": "028f",
+                "revision": "01",
+                "vendor_id": "9005"
+            },
+            {
+                "bus": "0000:11:1e.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2082",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:05.4",
+                "class": "080020",
+                "numa_node_id": "1",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0b.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0b.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "204a",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:00.0",
+                "class": "060000",
+                "numa_node_id": "0",
+                "product_id": "2020",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2044",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:08.1",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "2015",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:16.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0c.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2041",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:02:00.3",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1657",
+                "revision": "01",
+                "vendor_id": "14e4"
+            },
+            {
+                "bus": "0000:85:1d.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2057",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:12.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "204e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2045",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:12.4",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "204c",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2080",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:0f.0",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:05.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0b.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:00.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0b.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2048",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2086",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2042",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2046",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:00.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:02:00.1",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1657",
+                "revision": "01",
+                "vendor_id": "14e4"
+            },
+            {
+                "bus": "0000:85:1d.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2055",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:12.0",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "204c",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2043",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:11.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:12.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "204e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:09.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2066",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:05.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:0f.0",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:05.4",
+                "class": "080020",
+                "numa_node_id": "0",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0d.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "204a",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2084",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2040",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:00.0",
+                "class": "060400",
+                "numa_node_id": "1",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:10.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2044",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0b.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5d:00.1",
+                "class": "020000",
+                "numa_node_id": "0",
+                "product_id": "1528",
+                "revision": "01",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:15.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2041",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:08.1",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "2015",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:11.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0b.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "204b",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:12.0",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "204c",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:08.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2066",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.7",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1d.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2056",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:05.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0d.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2048",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:02.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "2032",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2082",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:05.4",
+                "class": "080020",
+                "numa_node_id": "0",
+                "product_id": "2026",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:01:00.1",
+                "class": "030000",
+                "numa_node_id": "0",
+                "product_id": "0538",
+                "revision": "02",
+                "vendor_id": "102b"
+            },
+            {
+                "bus": "0000:ae:0c.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2046",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2042",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:10.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2059",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0b.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2085",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:15.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2018",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0b.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2049",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:14.2",
+                "class": "118000",
+                "numa_node_id": "0",
+                "product_id": "a1b1",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:11.0",
+                "class": "ff0000",
+                "numa_node_id": "0",
+                "product_id": "a1ec",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.7",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2047",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:1c.4",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "a194",
+                "revision": "f9",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.5",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1d.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2054",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:05.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2034",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:0e.0",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:05.4",
+                "class": "080020",
+                "numa_node_id": "0",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:11.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:1e.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2080",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:05.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2025",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0d.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "204a",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:09.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0a.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0c.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2044",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0a.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2040",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:12.5",
+                "class": "110100",
+                "numa_node_id": "0",
+                "product_id": "204d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0e.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:05.4",
+                "class": "080020",
+                "numa_node_id": "0",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0f.0",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2083",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0a.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:0e.6",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:00.0",
+                "class": "060400",
+                "numa_node_id": "1",
+                "product_id": "2030",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:14.0",
+                "class": "0c0330",
+                "numa_node_id": "0",
+                "product_id": "a1af",
+                "revision": "09",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0b.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "204b",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:10.3",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0a.5",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2045",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:04.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:08.1",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:0f.3",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:08.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2066",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:08.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2016",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:05.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:11.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:0e.0",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "2058",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:05.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2024",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:5b:02.0",
+                "class": "060400",
+                "numa_node_id": "0",
+                "product_id": "2032",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:05.4",
+                "class": "080020",
+                "numa_node_id": "1",
+                "product_id": "2036",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0d.0",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2048",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:ae:0c.2",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "2042",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:10.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208e",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:00:04.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2021",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:36:0c.6",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2046",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:08.4",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:d7:12.5",
+                "class": "110100",
+                "numa_node_id": "1",
+                "product_id": "204d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:05.2",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2035",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:80:05.4",
+                "class": "080020",
+                "numa_node_id": "1",
+                "product_id": "2026",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:85:09.4",
+                "class": "088000",
+                "numa_node_id": "1",
+                "product_id": "208d",
+                "revision": "04",
+                "vendor_id": "8086"
+            },
+            {
+                "bus": "0000:11:1e.1",
+                "class": "088000",
+                "numa_node_id": "0",
+                "product_id": "2081",
+                "revision": "04",
+                "vendor_id": "8086"
+            }
+        ],
+        "root_disk": {
+            "by_path": "/dev/disk/by-path/pci-0000:12:00.0-scsi-0:1:0:0",
+            "hctl": "1:1:0:0",
+            "logical_sectors": 512,
+            "model": "LOGICAL VOLUME",
+            "name": "/dev/sdb",
+            "physical_sectors": 4096,
+            "rotational": false,
+            "serial": "PEYHL0C52HD057",
+            "size": 960139976704,
+            "tran": "sas",
+            "vendor": "HPE",
+            "wwn": "0x60000d10001cd119ebcc795aa0c1a869",
+            "wwn_vendor_extension": "0xebcc795aa0c1a869",
+            "wwn_with_extension": "0x60000d10001cd119ebcc795aa0c1a869"
+        },
+        "valid_interfaces": {
+            "eno1": {
+                "biosdevname": null,
+                "client_id": null,
+                "driver": "tg3",
+                "has_carrier": true,
+                "ipv4_address": "192.168.40.106",
+                "ipv6_address": "fe80::eeeb:b8ff:fe88:6870",
+                "lldp": [
+                    [
+                        1,
+                        "04a4b439576dee"
+                    ],
+                    [
+                        2,
+                        "0567693133"
+                    ],
+                    [
+                        3,
+                        "0078"
+                    ],
+                    [
+                        127,
+                        "00120f0500110011001100110011"
+                    ],
+                    [
+                        5,
+                        "4163636573732d432d53473235302d535732"
+                    ],
+                    [
+                        7,
+                        "00140014"
+                    ],
+                    [
+                        8,
+                        "05010a0a0a7002000186a000"
+                    ],
+                    [
+                        127,
+                        "0080c2010028"
+                    ],
+                    [
+                        0,
+                        ""
+                    ]
+                ],
+                "mac_address": "ec:eb:b8:88:68:70",
+                "name": "eno1",
+                "pci_address": "0000:02:00.0",
+                "product": "0x1657",
+                "pxe_enabled": true,
+                "speed_mbps": 1000,
+                "vendor": "0x14e4"
+            }
+        }
+    }
+}

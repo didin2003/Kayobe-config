@@ -1,0 +1,19 @@
+#cloud-config
+
+users:
+  - default
+  - name: ubuntu
+    gecos: Ubuntu Administrator
+    groups:
+      - sudo
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+
+ssh_pwauth: true
+disable_root: false
+
+chpasswd:
+  expire: false
+  list: |
+    ubuntu: admin

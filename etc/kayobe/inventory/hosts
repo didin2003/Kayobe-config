@@ -1,0 +1,9 @@
+[seed]
+seria ansible_host=192.168.40.11 ansible_user=ubuntu
+[controllers]
+bizaxl bmc_type=redfish bmc_address=192.168.20.11 bmc_username=Administrator bmc_password=YRSZTSYF
+[compute]
+bizaxl
+
+[storage]
+bizaxl

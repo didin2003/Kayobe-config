@@ -1,7 +1,8 @@
 ---
 ###############################################################################
 # Container engine configuration
-
+docker_registry: 192.168.40.11:5000
+docker_registry_insecure: true
 # Configures the container engine. Default is 'docker'.
 #container_engine:
 

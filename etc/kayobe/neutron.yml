@@ -59,7 +59,14 @@
 # in kolla_neutron_ml2_generic_switch_hosts, this may be set as a group or
 # host variable for the switch host.
 #kolla_neutron_ml2_generic_switch_extra:
+kolla_neutron_ml2_type_drivers:
+  - flat
+  - vlan
+  - vxlan
 
+kolla_neutron_ml2_network_vlan_ranges:
+  - physical_network: physnet1
+    range: "40:40"
 ###############################################################################
 # Dummy variable to allow Ansible to accept this file.
 workaround_ansible_issue_8743: yes

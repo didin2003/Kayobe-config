@@ -26,10 +26,10 @@
 # Diskimage-builder configuration.
 
 # DIB base OS element. Default is {{ os_distribution }}.
-#kolla_bifrost_dib_os_element:
+kolla_bifrost_dib_os_element: ubuntu
 
 # DIB image OS release. Default is {{ os_release }}.
-#kolla_bifrost_dib_os_release:
+kolla_bifrost_dib_os_release: noble
 
 # List of default DIB elements. Default is ["enable-serial-console", "vm"].
 #kolla_bifrost_dib_elements_default:
@@ -80,7 +80,7 @@
 # Ironic configuration.
 
 # List of hardware types to enable for Bifrost's Ironic.
-#kolla_bifrost_enabled_hardware_types:
+kolla_bifrost_enabled_hardware_types: [redfish]
 
 # List of extra kernel parameters for Bifrost's Ironic PXE configuration.
 # Default is empty.

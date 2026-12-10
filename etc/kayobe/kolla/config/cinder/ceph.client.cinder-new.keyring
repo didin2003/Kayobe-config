@@ -1,0 +1,5 @@
+[client.cinder-new]
+	key = AQBFQxFrMV+aCRAArzziSCxsKj0eE6jp2HVYHw==
+	caps mgr = "profile rbd pool=new-volume"
+	caps mon = "profile rbd"
+	caps osd = "profile rbd pool=new-volume, profile rbd-read-only pool=new-image"

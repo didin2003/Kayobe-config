@@ -11,7 +11,8 @@
 # Compute network interface configuration.
 
 # List of networks to which compute nodes are attached.
-#compute_network_interfaces:
+compute_network_interfaces:
+  - provision_net
 
 # List of default networks to which compute nodes are attached.
 #compute_default_network_interfaces:

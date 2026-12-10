@@ -46,7 +46,7 @@
 
 # OS distribution name. Valid options are "centos", "rocky", "ubuntu". Default
 # is "rocky".
-#os_distribution:
+os_distribution: ubuntu
 
 # Mapping from OS distribution name to OS family. Supported keys are
 # "centos", "rocky", and "ubuntu".
@@ -59,7 +59,7 @@
 # OS release. Valid options are "10-stream" when os_distribution is "centos",
 # "10" when os_distribution is "rocky", or "noble" when os_distribution is
 # "ubuntu".
-#os_release:
+os_release: noble
 
 ###############################################################################
 # Ansible configuration.
@@ -91,7 +91,6 @@
 # Network configuration engine. Valid options are "default" and "nmstate".
 # Default is "default".
 #network_engine: default
-
 ###############################################################################
 # Dummy variable to allow Ansible to accept this file.
 workaround_ansible_issue_8743: yes

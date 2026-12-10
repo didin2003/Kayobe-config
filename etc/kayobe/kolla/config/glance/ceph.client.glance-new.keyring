@@ -1,0 +1,5 @@
+[client.glance-new]
+	key = AQCBHBFr+BuEFBAA5ZOScMfZPXIUZeAV+CVZuw==
+	caps mgr = "profile rbd pool=new-image"
+	caps mon = "profile rbd"
+	caps osd = "profile rbd pool=new-image"

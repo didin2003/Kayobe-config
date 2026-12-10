@@ -72,7 +72,7 @@
 
 # Kolla base container image distribution. Options are "centos", "debian",
 # "rocky", "ubuntu". Default is {{ os_distribution }}.
-#kolla_base_distro:
+kolla_base_distro: ubuntu
 
 # Kolla base container image distribution version default map.
 # Defines default versions for each distribution.
@@ -84,10 +84,10 @@
 
 # URL of docker registry to use for Kolla images. Default is not set, in which
 # case Quay.io will be used.
-#kolla_docker_registry:
+kolla_docker_registry: "192.168.40.11:5000"
 
 # Docker namespace to use for Kolla images. Default is 'openstack.kolla'.
-#kolla_docker_namespace:
+kolla_docker_namespace: openstack-prod
 
 # Username to use to access a docker registry. Default is not set, in which
 # case the registry will be used without authentication.
@@ -104,7 +104,7 @@
 # Docker tag applied to built container images. Default is {{
 # kolla_openstack_release }}-{{ kolla_base_distro }}-{{
 # kolla_base_distro_version }}.
-#kolla_tag:
+kolla_tag: "2026.1-rc1"
 
 # Dict mapping names of sources to their definitions.
 # See kolla.common.config for details.
@@ -321,7 +321,7 @@
 #kolla_enable_external_mariadb_load_balancer:
 #kolla_enable_fluentd:
 #kolla_enable_fluentd_systemd:
-#kolla_enable_glance:
+kolla_enable_glance: true
 #kolla_enable_glance_horizon_policy_file:
 #kolla_enable_glance_image_cache:
 #kolla_enable_gnocchi:
@@ -369,7 +369,7 @@
 #kolla_enable_manila_backend_generic:
 #kolla_enable_manila_backend_glusterfs_nfs:
 #kolla_enable_manila_backend_hnas:
-#kolla_enable_mariabackup:
+kolla_enable_mariabackup: "yes"
 #kolla_enable_mariadb:
 #kolla_enable_masakari:
 #kolla_enable_masakari_hostmonitor:
@@ -444,7 +444,15 @@
 #kolla_enable_trove_singletenant:
 #kolla_enable_valkey:
 #kolla_enable_watcher:
-
+kolla_enable_haproxy: true
+kolla_enable_keystone: true
+kolla_enable_glance: true
+kolla_enable_nova: true
+kolla_enable_neutron: true
+kolla_enable_placement: true
+kolla_enable_cinder_backend_lvm: false
+kolla_enable_cinder: true
+kolla_enable_horizon: true
 ###############################################################################
 # Kolla custom config generation.
 

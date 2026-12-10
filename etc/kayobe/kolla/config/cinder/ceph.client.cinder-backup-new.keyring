@@ -1,0 +1,5 @@
+[client.cinder-backup-new]
+	key = AgA8DRBreoXKOCAAyq9pJgd9EPBOieIqnVhwSDvD8dJQo0/lm75e7HfUrtY=
+	caps mgr = "profile rbd pool=new-backups"
+	caps mon = "profile rbd"
+	caps osd = "profile rbd pool=new-backups"

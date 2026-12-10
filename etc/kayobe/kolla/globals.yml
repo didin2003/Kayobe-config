@@ -1,2 +1,16 @@
 ---
 # Add extra Kolla global configuration here.
+openstack_tag: "2026.1-rc1"
+neutron_external_interface: "eno3"
+
+# Ceph (shared external cluster) for the new cloud
+glance_backend_ceph: "yes"
+cinder_backend_ceph: "yes"
+cinder_backup_driver: "ceph"
+
+ceph_glance_user: "glance-new"
+ceph_glance_pool_name: "new-image"
+ceph_cinder_user: "cinder-new"
+ceph_cinder_pool_name: "new-volume"
+ceph_cinder_backup_user: "cinder-backup-new"
+ceph_cinder_backup_pool_name: "new-backups"
